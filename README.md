@@ -61,22 +61,37 @@ Fill in the config.properties file (src/main/resources/config.properties) with y
 Properties
 
 # --- GEMINI AI ---
+
 gemini.api.key=YOUR_GEMINI_API_KEY_HERE
+
 gemini.llm.model=gemini-2.5-flash
 
+
 # --- INFOBIP & WHATSAPP ---
+
 infobip.api.key=YOUR_INFOBIP_API_KEY_HERE
+
 infobip.base.url=https://YOUR_CLUSTER.api.infobip.com
-whatsapp.sender.number=YOUR_INFOBIP_SENDER_NUMBER
+
+whatsapp.sender.number=YOUR_INFOBIP_SENDER_NUMBER0
+
 whatsapp.recipient.number=RECIPIENT_WHATSAPP_NUMBER
 
+
 # --- FTP (WordPress Hosting) ---
+
 ftp.host=YOUR_FTP_ADDRESS
+
 ftp.port=YOUR_FTP_PORT
+
 ftp.user=YOUR_FTP_USER
+
 ftp.pass=YOUR_FTP_PASSWORD
+
 ftp.root.path=/home/ecostar2/public_html/
+
 site.base.url=YOUR_ADDRESS_FROM_SITE_WHERE_THE_UPLOAD_WAS_MADE
+
 
 Execution Flow & Troubleshooting
 

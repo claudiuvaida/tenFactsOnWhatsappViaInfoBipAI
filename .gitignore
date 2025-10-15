@@ -33,7 +33,7 @@ build/
 !**/src/test/**/build/
 
 ## config file
-src/main/resources/config.properties
+!**/src/main/resources/config.properties
 
 ### VS Code ###
 .vscode/

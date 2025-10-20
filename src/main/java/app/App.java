@@ -20,7 +20,6 @@ public class App {
     public App() {
         // Initializați ConfigLoader în constructor
         this.config = new ConfigLoader();
-//        asdsaddsa
     }
 
     public static void main(String[] args) {

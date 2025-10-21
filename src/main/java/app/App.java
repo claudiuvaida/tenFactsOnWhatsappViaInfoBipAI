@@ -27,7 +27,7 @@ public class App {
         try {
             new App().runSingleTask();
             System.out.println("--- AI Fact Agent FINISHED successfully ---");
-            System.exit(0); // Explicitly exit after success
+            System.exit(0); // Explicitly exit after successa
 
         } catch (Exception e) {
             System.err.println("❌ FATAL ERROR: Application failed to complete the task.");
